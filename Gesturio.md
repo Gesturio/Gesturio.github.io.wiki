@@ -25,6 +25,8 @@ Welcome to the Gesturio.github.io wiki!
 
 ![M](https://dl.dropboxusercontent.com/u/54823528/m.png)
 
-Result
+## Result
+
+Испытания показали, что function based on Gaussian function показала наилучшию надежность распознавания
 
 ![Result](https://dl.dropboxusercontent.com/u/54823528/gr.png)
