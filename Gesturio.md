@@ -1,4 +1,8 @@
 Welcome to the Gesturio.github.io wiki!
+
+## Introduction
+Данный алгоритм распознавания жестов, в терминах машинного обучения, является задачей классификации через поиск ближайшего соседа.
+
 ![model](https://dl.dropboxusercontent.com/u/54823528/model.png)
 
 
