@@ -10,16 +10,16 @@ Welcome to the Gesturio.github.io wiki!
 ## Feature space
 Для каждого жеста было произведено порядка 50 измерений степеней свободы. По полученным данным были расчитаны Математическое ожидание (Expected value) и среднеквадратическое отклонение (Standard deviation) каждой степени свободы для каждого жеста.
 
-## Recognition
-Для поиска ближайшего соседа я использовал несколько различных меотдов и метрик, таких как: Euclidean distance, L1 distance, Correlation, Cosine similarity, custom function based on Gaussian function and Fuzzy set theory.
-
-Своя функция выглядит следующим образом
 ![computing](https://dl.dropboxusercontent.com/u/54823528/LP-graph.png)
 
 ![Compute](https://dl.dropboxusercontent.com/u/54823528/c.png)
 
-![Fuzzy](https://dl.dropboxusercontent.com/u/54823528/fuzzy.png)
+## Recognition
+Для поиска ближайшего соседа я использовал несколько различных меотдов и метрик, таких как: Euclidean distance, L1 distance, Correlation, Cosine similarity, custom function based on Gaussian function and Fuzzy set theory.
 
+Своя функция выглядит следующим образом
+
+![Fuzzy](https://dl.dropboxusercontent.com/u/54823528/fuzzy.png) 
 ![X](https://dl.dropboxusercontent.com/u/54823528/x.png)
 
 ![А](https://dl.dropboxusercontent.com/u/54823528/f.png)
