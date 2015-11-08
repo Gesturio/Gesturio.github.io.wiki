@@ -19,8 +19,7 @@ Welcome to the Gesturio.github.io wiki!
 
 Своя функция выглядит следующим образом
 
-![Fuzzy](https://dl.dropboxusercontent.com/u/54823528/fuzzy.png) 
-![X](https://dl.dropboxusercontent.com/u/54823528/x.png)
+![Fuzzy](https://dl.dropboxusercontent.com/u/54823528/mmmm.png) 
 
 ![А](https://dl.dropboxusercontent.com/u/54823528/f.png)
 
