@@ -1,5 +1,3 @@
-Welcome to the Gesturio.github.io wiki!
-
 ## Introduction
 
 This gesture recognition algorithm in terms of machine learning is the task of classifying by searching for the nearest neighbour.
